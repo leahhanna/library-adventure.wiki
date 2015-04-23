@@ -1,7 +1,8 @@
 Welcome to the library-adventure wiki!
 
-Minutes of Project:
+Interface ------------------- Data Storage ------ Report Generation -----------------------------Making it Pretty
 
+Minutes of Project Meetings:
 4/20 - Kayla
 Discussed initial research
 
